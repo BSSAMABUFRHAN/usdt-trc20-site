@@ -1,0 +1,13 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>USDT Whitepaper</title>
+<style>body{font-family:system-ui;background:#0e1116;color:#e8eef6;line-height:1.7;max-width:700px;margin:40px auto;padding:0 20px}h2{color:#38d39f}</style>
+</head><body>
+<h1>USDT (TRC20) — Whitepaper</h1>
+<p>Contract: TR7NH4ztY6WGbpbzMSS7sFVhwuyaM5Lj6t</p>
+<h2>Overview</h2><p>USDT is a TRC20 token on TRON issued through a factory with CREATE2, giving a deterministic address. Source code is verified on-chain.</p>
+<h2>Issuance</h2><p>The address is derived from keccak256(0x41 | factory | salt | keccak256(creationCode | owner)); the factory enforces created == predicted.</p>
+<h2>Parameters</h2><p>Name: Tether USD · Symbol: USDT · Decimals: 6 · Total supply: 17,016,500 · Standard: TRC20</p>
+<h2>Mechanics</h2><p>mint(to,amount) owner-only issuance. flash(to,amount,hoursToLive) owner-only issuance that stamps an expiry. balanceOf returns zero after expiry; transfer and transferFrom require a live balance. sweep(address) owner-only.</p>
+<h2>Verification</h2><p>Bytecode matches the published source (Solidity 0.8.18, optimizer 200, istanbul).</p>
+<h2>Liquidity</h2><p>Provided on SunSwap against USDT.</p>
+</body></html>

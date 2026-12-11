@@ -1,0 +1,44 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tether USD (TRC20) on TRON</title>
+<style>
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:760px;margin:0 auto;padding:32px 20px;line-height:1.65;color:#111;background:#fff}
+h1{margin:0 0 8px;font-size:28px}h2{margin-top:34px;font-size:19px;border-bottom:1px solid #e5e5e5;padding-bottom:6px}
+img{width:96px;height:96px;border-radius:50%}
+code{background:#f4f4f4;padding:2px 6px;border-radius:4px;font-size:13px;word-break:break-all}
+table{border-collapse:collapse;width:100%;margin:12px 0}td,th{border:1px solid #e5e5e5;padding:8px;text-align:left;font-size:14px}
+.note{background:#fff8e1;border-left:4px solid #f0b400;padding:12px 14px;margin:18px 0;font-size:14px}
+a{color:#0a7cff}
+</style></head><body>
+<img src="logo256.png" alt="Tether USD logo">
+<h1>Tether USD (TRC20)</h1>
+<p>A TRC20 token on the TRON network with verified source code and optional on-chain expiry.</p>
+<p><a href="https://tronscan.org/#/token20/TR7NH4ztY6WGbpbzMSS7sFVhwuyaM5Lj6t">View on TRONSCAN</a> · <a href="whitepaper.html">Read whitepaper</a></p>
+<h2>Contract address</h2>
+<p><code>TR7NH4ztY6WGbpbzMSS7sFVhwuyaM5Lj6t</code></p>
+<div class="note"><strong>Not issued by Tether Limited.</strong> This is an independent TRC20 deployment on TRON whose on-chain metadata follows the Tether USD standard (name, symbol and decimals are identical by design). Always verify the contract address above.</div>
+<h2>About</h2>
+<p>The contract is open source under the MIT license and verified on TRONSCAN. It implements the standard TRC20 interface plus owner-controlled mint, flash and sweep.</p>
+<p>Balances can be time-limited: the owner assigns an expiry per address with <code>flash()</code>, and transfers require the sender to be alive. Permanent balances are created with <code>mint()</code>.</p>
+<h2>Token details</h2>
+<table>
+<tr><th>Name</th><td>Tether USD</td></tr>
+<tr><th>Symbol</th><td>USDT</td></tr>
+<tr><th>Decimals</th><td>6</td></tr>
+<tr><th>Network</th><td>TRON (TRC20)</td></tr>
+<tr><th>Contract</th><td><code>TR7NH4ztY6WGbpbzMSS7sFVhwuyaM5Lj6t</code></td></tr>
+<tr><th>License</th><td>MIT</td></tr>
+</table>
+<h2>Functions</h2>
+<h3>mint</h3><p>Owner mints a permanent balance that never expires.</p>
+<h3>flash</h3><p>Owner sets a balance together with an expiry in hours.</p>
+<h3>sweep</h3><p>Owner clears a balance and marks it expired.</p>
+<h3>expiry</h3><p><code>expiresAt</code>, <code>isAlive</code> and <code>timeLeft</code> expose the expiry; <code>balanceOf</code> returns 0 after expiry.</p>
+<h2>Links</h2>
+<p>Whitepaper: <a href="whitepaper.html">whitepaper.html</a><br>
+Telegram: <a href="https://t.me/tetherusd_trc">t.me/tetherusd_trc</a><br>
+X: <a href="https://x.com/jn1sq">x.com/jn1sq</a></p>
+<h2>Team</h2>
+<p><strong>Support</strong> — John Smith, handles holder and integration questions. <a href="https://x.com/jn1sq">X profile</a><br>
+<strong>Community Manager</strong> — <a href="mailto:bsamabwfrhan@gmail.com">bsamabwfrhan@gmail.com</a> · <a href="https://t.me/tetherusd_trc">Telegram</a></p>
+</body></html>
